@@ -1,12 +1,12 @@
-##### **# Mini-projet : Système de détection d'intrusions (IDS)**
+##### **# Mini-projet:Système de détection d'intrusions (IDS)**
 
 
 
-**Module :**Apprentissage automatique pour les réseaux
+Module :Apprentissage automatique pour les réseaux
 
 
 
-**##Auteurs**
+**## Auteurs**
 
 \- Zetout Imene
 
@@ -14,31 +14,29 @@
 
 
 
-**##Description:**
+**## Description:**
 
 Ce mini-projet consiste à réaliser un système de détection d'intrusions (IDS) basé sur le Machine Learning. L'objectif est de distinguer le trafic réseau normal des différents types d'attaques à partir du dataset CIC-IDS2017.
 
 
 
-**##Organisation du projet:**
+**## Organisation du projet:**
 
 
 
-data/ : données du projet.
+data/: données du projet.
 
-notebooks/ : notebooks Jupyter.
+notebooks/: notebooks Jupyter.
 
-src/ : code source.
+src/: code source.
 
-results/ : résultats et visualisations.
+results/: résultats et visualisations.
 
-report/ : rapport et documents du projet.
+report/: le rapport et les figures
 
 
 
-**##Installation:**
-
-conda activate ml-securite
+**## Installation:**
 
 jupyter notebook
 

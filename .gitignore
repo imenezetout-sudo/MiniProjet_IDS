@@ -1,5 +1,5 @@
-data/
 .ipynb_checkpoints/
 __pycache__/
-*.csv
 *.pkl
+data/*.csv
+!data/echantillon.csv

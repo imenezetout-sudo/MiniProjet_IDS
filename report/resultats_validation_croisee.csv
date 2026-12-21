@@ -1,0 +1,7 @@
+Modèle,Variables,F1 macro,Écart-type
+Régression logistique,Avec port,0.9264,0.0034
+Random Forest,Avec port,0.9962,0.0007
+Gradient boosting,Avec port,0.9971,0.0005
+Régression logistique,Sans port,0.9126,0.0024
+Random Forest,Sans port,0.9946,0.0006
+Gradient boosting,Sans port,0.9956,0.0009

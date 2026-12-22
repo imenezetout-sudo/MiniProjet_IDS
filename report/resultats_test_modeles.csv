@@ -1,10 +1,10 @@
 ,Gradient boosting,Random Forest
-F1 macro,0.9972,0.9971
-Précision macro,0.9971,0.9974
-Rappel macro,0.9973,0.9968
-PR-AUC macro,0.9992,0.999
-Taux de faux positifs,0.0015,0.001
-Attaques manquées,4.0,15.0
-Taux de détection,0.9997,0.9988
-Temps d'entraînement (s),23.6928,10.7842
-Temps par flux (ms),0.0697,0.0121
+F1 macro,0.9973,0.9969
+Précision macro,0.997,0.9966
+Rappel macro,0.9975,0.9972
+PR-AUC macro,0.9992,0.9989
+Taux de faux positifs,0.0015,0.0035
+Attaques manquées,5.0,11.0
+Taux de détection,0.9996,0.9991
+Temps d'entraînement (s),12.3892,2.5573
+Temps par flux (ms),0.0232,0.0052

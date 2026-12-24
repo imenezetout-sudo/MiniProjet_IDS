@@ -6,5 +6,5 @@ PR-AUC macro,0.9992,0.9989
 Taux de faux positifs,0.0015,0.0035
 Attaques manquées,5.0,11.0
 Taux de détection,0.9996,0.9991
-Temps d'entraînement (s),12.3892,2.5573
-Temps par flux (ms),0.0232,0.0052
+Temps d'entraînement (s),12.5598,2.6346
+Temps par flux (ms),0.0194,0.0055
